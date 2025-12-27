@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">XCross</string>
+    <string name="tic_tac_toe">TIC TAC TOE</string>
+    <string name="easy">Лёгкая</string>
+    <string name="medium">Средняя</string>
+    <string name="impossible">Невозможно</string>
+    <string name="hard">Сложная</string>
+    <string name="withFriend">С другом</string>
+    <string name="gameMode">Режим игры</string>
+    <string name="x_0_0_o_0">X 0 : 0 O | Ничьи: 0</string>
+    <string name="Move">Ход</string>
+    <string name="restart">Заново</string>
+    <string name="toMenu">В меню</string>
+</resources>

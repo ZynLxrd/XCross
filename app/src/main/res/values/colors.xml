@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_main">#F2F4F6</color>
+    <color name="panel">#FFFFFF</color>
+    <color name="accent">#7FA6C9</color>
+    <color name="accent_light">#D6E0EA</color>
+    <color name="x_color">#7FA6C9</color>
+    <color name="o_color">#D6A5A5</color>
+    <color name="text_main">#2F3A44</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="win_highlight">#D6E4F0</color>
+</resources>
